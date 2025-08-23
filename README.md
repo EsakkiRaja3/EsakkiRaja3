@@ -3,11 +3,6 @@
 # 👋 Hi, I’m Esakki Raja
 **Backend-focused Software Engineer** · Java / Kotlin · GCP · Microservices · DevOps
 
-[![Email](https://img.shields.io/badge/-email%40example.com-371e77?style=flat&logo=gmail&logoColor=white)](mailto:esakkiraja.g123@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-linkedin.com/in/username-371e77?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/esakkirajag)
-[![GitHub](https://img.shields.io/badge/-github.com/username-371e77?style=flat&logo=github&logoColor=white)](https://github.com/EsakkiRaja3)
-[![LeetCode](https://img.shields.io/badge/-leetcode.com/username-371e77?style=flat&logo=leetcode&logoColor=white)](https://leetcode.com/Esakki_Raja_G)
-
 ---
 
 ## 💻 Tech Stack:
